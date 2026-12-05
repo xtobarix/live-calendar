@@ -3,46 +3,45 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '7,37 * * * *'
-permissions: {}
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/calendar-source-test.yml'
+      - 'scripts/timetree-snapshot.py'
+permissions:
+  contents: read
 concurrency:
   group: calendar-source-test
   cancel-in-progress: false
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
     steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
       - name: Install isolated public-calendar exporter
         run: |
           python3 -m venv "$RUNNER_TEMP/calendar-test"
           "$RUNNER_TEMP/calendar-test/bin/pip" install 'timetree-exporter==1.0.0'
-      - name: Test public calendars (no credentials or repository writes)
+      - name: Check that the static and interactive views agree
+        run: python3 scripts/render-calendar.py --check
+      - name: Collect both public TimeTree calendars
+        shell: bash
         run: |
           set -euo pipefail
           export PATH="$RUNNER_TEMP/calendar-test/bin:$PATH"
-          timetree-exporter --public-calendar -c qualy -o "$RUNNER_TEMP/qualy.ics" </dev/null
-          timetree-exporter --public-calendar -c rimmir_info -o "$RUNNER_TEMP/rimmir_info.ics" </dev/null
-          python - <<'PY'
-          import os
-          from pathlib import Path
-          from datetime import date, datetime
-          from zoneinfo import ZoneInfo
-          from icalendar import Calendar
-          today = datetime.now(ZoneInfo("Asia/Tokyo")).date()
-          lines = ["## TimeTree public calendar test", "", "This test does not modify the published calendar.", ""]
-          for slug in ("qualy", "rimmir_info"):
-              cal = Calendar.from_ical((Path(os.environ["RUNNER_TEMP"]) / (slug + ".ics")).read_bytes())
-              events = cal.walk("VEVENT")
-              future = []
-              for event in events:
-                  start = event.decoded("DTSTART")
-                  if isinstance(start, datetime):
-                      start = start.astimezone(ZoneInfo("Asia/Tokyo")).date() if start.tzinfo else start.date()
-                  if isinstance(start, date) and start >= today:
-                      future.append(event)
-              if not future:
-                  raise RuntimeError("No future events returned for " + slug + "; existing calendar remains unchanged")
-              lines.append(f"- {slug}: {len(future)} upcoming events")
-          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
-              f.write("\n".join(lines) + "\n")
-          PY
+          python scripts/timetree-snapshot.py --output "$RUNNER_TEMP/timetree-candidates.json" | tee "$RUNNER_TEMP/cal-summary"
+          {
+            echo '## TimeTree public calendars'
+            echo 'These are candidates for cross-checking. The published calendar was not overwritten.'
+            cat "$RUNNER_TEMP/cal-summary"
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Save verified-format TimeTree candidates
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: timetree-candidates
+          path: ${{ runner.temp }}/timetree-candidates.json
+          if-no-files-found: error
+          retention-days: 2
