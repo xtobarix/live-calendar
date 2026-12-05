@@ -1,0 +1,48 @@
+name: Calendar source test
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,37 * * * *'
+permissions: {}
+concurrency:
+  group: calendar-source-test
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Install isolated public-calendar exporter
+        run: |
+          python3 -m venv "$RUNNER_TEMP/calendar-test"
+          "$RUNNER_TEMP/calendar-test/bin/pip" install 'timetree-exporter==1.0.0'
+      - name: Test public calendars (no credentials or repository writes)
+        run: |
+          set -euo pipefail
+          export PATH="$RUNNER_TEMP/calendar-test/bin:$PATH"
+          timetree-exporter --public-calendar -c qualy -o "$RUNNER_TEMP/qualy.ics" </dev/null
+          timetree-exporter --public-calendar -c rimmir_info -o "$RUNNER_TEMP/rimmir_info.ics" </dev/null
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from datetime import date, datetime
+          from zoneinfo import ZoneInfo
+          from icalendar import Calendar
+          today = datetime.now(ZoneInfo("Asia/Tokyo")).date()
+          lines = ["## TimeTree public calendar test", "", "This test does not modify the published calendar.", ""]
+          for slug in ("qualy", "rimmir_info"):
+              cal = Calendar.from_ical((Path(os.environ["RUNNER_TEMP"]) / (slug + ".ics")).read_bytes())
+              events = cal.walk("VEVENT")
+              future = []
+              for event in events:
+                  start = event.decoded("DTSTART")
+                  if isinstance(start, datetime):
+                      start = start.astimezone(ZoneInfo("Asia/Tokyo")).date() if start.tzinfo else start.date()
+                  if isinstance(start, date) and start >= today:
+                      future.append(event)
+              if not future:
+                  raise RuntimeError("No future events returned for " + slug + "; existing calendar remains unchanged")
+              lines.append(f"- {slug}: {len(future)} upcoming events")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write("\n".join(lines) + "\n")
+          PY
