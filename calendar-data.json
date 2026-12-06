@@ -49,7 +49,7 @@
       "観覧無料",
       "d",
       "",
-      "販売・配券17:30開始。雨天時は開催場所が変更になる場合あり。 Qu♡Alyは撮影可と告知。動画撮影やSNS掲載の可否は当日確認。"
+      "販売・配券17:30開始。雨天時は開催場所が変更になる場合あり。 Qu♡Alyは撮影可と告知。動画撮影やSNS掲載の可否は当日確認。 Qu♡Alyの特典会では10秒動画券・写メ券・私物サイン券などは使用不可。"
     ],
     [
       "2026-12-12",
@@ -70,7 +70,7 @@
       "前方3,000円・通常1,000円・女性学生500円＋1D（当日各＋1,000円）",
       "plasai-20261212",
       "https://ticketdive.com/event/plasai_1212",
-      "チケット販売は12/7 22:00開始。Qu♡Alyの出演時間・特典会は確認でき次第追記。"
+      "チケット販売は12/7 22:00開始。"
     ],
     [
       "2026-12-12",
@@ -1009,6 +1009,11 @@
             "12:40–13:05",
             "💜 ЯiM:MiR",
             "13:10–14:10"
+          ],
+          [
+            "19:45–20:10",
+            "🩷 Qu♡Aly",
+            "20:40–21:40（終演後）"
           ]
         ]
       ]
@@ -1022,5 +1027,5 @@
     "k": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_836230_1795686120201.jpeg&w=1120",
     "o": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_938523_1796191456097.webp&w=1120"
   },
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 }
