@@ -130,7 +130,7 @@
       "b",
       "PIXELATION!! CIRCUIT",
       "心斎橋SUNHALL・FANJ twice",
-      "10:30／11:00（出演時間未確認）",
+      "10:30／11:00",
       "前売4,000円・当日5,000円＋1D 700円",
       "i",
       "https://ticketdive.com/event/PIX_CIRCUIT",
@@ -156,6 +156,17 @@
       "k",
       "https://ticketdive.com/event/habateke_circuit",
       "リストバンド交換はamHALLのみ。"
+    ],
+    [
+      "2026-12-21",
+      "b",
+      "VIVID SOUND CIRCUIT",
+      "心斎橋SUNHALLほか（7会場）",
+      "12:00／13:00",
+      "先行優先3,700円（1D込み）",
+      "vivid-20261221",
+      "https://ticketdive.com/event/VSC20261221",
+      "両グループの出演はTicketDiveに掲載。出演会場・時刻は未確認。優先先行抽選：12/8 23:00〜12/13 23:59。"
     ],
     [
       "2026-12-22",
@@ -321,6 +332,28 @@
       "20270126-run-birthday",
       "",
       "日付・会場のみ確認。開場・開演・チケット情報は未確認。"
+    ],
+    [
+      "2027-02-06",
+      "r",
+      "明智光秀音楽フェス2027",
+      "琵琶湖グランドホテル 2F コンベンションホール",
+      "未確認",
+      "未確認",
+      "akechi-20270206",
+      "",
+      "ЯiM:MiR公式TimeTreeに掲載。出演時間・チケット詳細は確認でき次第追記。"
+    ],
+    [
+      "2027-02-07",
+      "r",
+      "明智光秀音楽フェス2027",
+      "琵琶湖グランドホテル 2F コンベンションホール",
+      "未確認",
+      "未確認",
+      "akechi-20270207",
+      "",
+      "ЯiM:MiR公式TimeTreeに掲載。出演時間・チケット詳細は確認でき次第追記。"
     ],
     [
       "2027-02-25",
@@ -1041,6 +1074,18 @@
           ]
         ]
       ]
+    ],
+    "i": [
+      [
+        "心斎橋SUNHALL（ЯiM:MiR公式TimeTree）",
+        [
+          [
+            "19:30–19:55",
+            "💜 ЯiM:MiR",
+            "20:25–21:25"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -1051,5 +1096,5 @@
     "k": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_836230_1795686120201.jpeg&w=1120",
     "o": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_938523_1796191456097.webp&w=1120"
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }
