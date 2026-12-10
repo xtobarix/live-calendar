@@ -87,6 +87,17 @@
     [
       "2026-12-13",
       "q",
+      "アナフェス名古屋mini vol.332",
+      "伏見ライオンシアター",
+      "11:50／12:10",
+      "優先2,000円・通常1,000円（当日各＋1,000円）",
+      "anifes-nagoya-20261213",
+      "https://livepocket.jp/e/mini-1213",
+      "12/11 22:15発売。午後のmini TIFとは別公演。"
+    ],
+    [
+      "2026-12-13",
+      "q",
       "mini TIF in Nagoya vol.11",
       "名古屋ReNY limited",
       "第2部：14:40／14:55",
@@ -104,7 +115,7 @@
       "一般2,000円・優先2,500円＋1D",
       "20261213-varon",
       "https://ticketdive.com/event/IdolSukiNanigaWarui1213",
-      "前売受付は12/13 13:20まで。ЯiM:MiRの出演は17:30からですが、前売は開演時に締切。"
+      "前売受付は12/13 13:20まで。ЯiM:MiRの出演は17:30からですが、前売は開演時に締切。 湖ノ瀬じゅりは欠席（グループ公式発表）。"
     ],
     [
       "2026-12-13",
@@ -114,7 +125,8 @@
       "18:40／19:00",
       "一般1,500円・優先2,000円＋1D",
       "20261213-abstract",
-      "https://ticketdive.com/event/AbstractColorful1213"
+      "https://ticketdive.com/event/AbstractColorful1213",
+      "湖ノ瀬じゅりは欠席（グループ公式発表）。"
     ],
     [
       "2026-12-19",
@@ -1110,6 +1122,18 @@
           ]
         ]
       ]
+    ],
+    "anifes-nagoya-20261213": [
+      [
+        "公式発表の出演時間",
+        [
+          [
+            "12:10–12:30",
+            "🩷 Qu♡Aly",
+            "12:30–13:30（並行）"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -1120,5 +1144,5 @@
     "k": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_836230_1795686120201.jpeg&w=1120",
     "o": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_938523_1796191456097.webp&w=1120"
   },
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
