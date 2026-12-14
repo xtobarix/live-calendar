@@ -191,7 +191,7 @@
       "先行優先3,700円（1D込み）・一般チケット0円（別途1D）",
       "vivid-20261221",
       "https://ticketdive.com/event/VSC20261221",
-      "両グループ出演。出演会場・時刻は未発表。優先先行抽選：12/8 23:00〜12/13 23:59。一般販売：12/14 23:00〜12/20 23:59（主催者案内）。"
+      "Qu♡Alyは心斎橋SUNHALL、ЯiM:MiRはアメリカ村DROPと心斎橋SUNHALLに出演。なんばHatch公演とは別チケット。一般販売は12/14 23:00〜12/20 23:59。各グループの1ptは優先チケットのみ。"
     ],
     [
       "2026-12-22",
@@ -1146,6 +1146,33 @@
           ]
         ]
       ]
+    ],
+    "vivid-20261221": [
+      [
+        "アメリカ村 DROP",
+        [
+          [
+            "14:50〜15:15",
+            "ЯiM:MiR",
+            "15:25〜16:25（特典会G）"
+          ]
+        ]
+      ],
+      [
+        "心斎橋 SUNHALL",
+        [
+          [
+            "18:20〜18:50",
+            "ЯiM:MiR",
+            "19:00〜20:00（特典会A）"
+          ],
+          [
+            "19:20〜19:50",
+            "Qu♡Aly",
+            "21:00〜22:00（終演後）"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -1156,5 +1183,5 @@
     "k": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_836230_1795686120201.jpeg&w=1120",
     "o": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_938523_1796191456097.webp&w=1120"
   },
-  "updated": "2026-12-13"
+  "updated": "2026-12-14"
 }
