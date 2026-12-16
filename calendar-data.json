@@ -155,10 +155,11 @@
       "b",
       "Kawaii’Christmas’Night",
       "十三GABU",
-      "11:00／11:20",
-      "一般2,000円・優先3,000円＋1D",
+      "11:10／11:30",
+      "優先3,000円・一般2,000円・女性1,000円（各＋1D）",
       "j",
-      "https://livepocket.jp/e/kawaii1220"
+      "https://livepocket.jp/e/kawaii1220",
+      "12/16のQu♡Aly公式発表で開場・開演を変更（旧11:00／11:20）。Qu♡Alyは1pt。ЯiM:MiRの出演・特典会時刻は未確認。"
     ],
     [
       "2026-12-20",
@@ -339,14 +340,14 @@
     ],
     [
       "2027-01-10",
-      "r",
+      "b",
       "GIRLS☆DELIGHT #428",
       "梅田BananaHall",
       "11:30／12:00",
       "優先S4,000円・一般A2,000円（当日各＋1,000円、各＋1D）",
       "20270110-girls-delight428",
       "https://livepocket.jp/e/girls_delight428",
-      "ЯiM:MiR公式告知：12/17 21:00発売、1pt。湖ノ瀬じゅりは欠席。出演・特典会時刻は後日発表。"
+      "両グループ公式告知：12/17 21:00発売、各1pt。湖ノ瀬じゅりは欠席。出演・特典会時刻は後日発表。Qu♡Aly公式案内：並行特典会の場合は三共梅田ビルB1F会議室（大阪市北区堂山町1-5）、終演後の場合は会場内。"
     ],
     [
       "2027-01-16",
@@ -1244,6 +1245,18 @@
           ]
         ]
       ]
+    ],
+    "j": [
+      [
+        "Qu♡Aly公式の出演・特典会時間",
+        [
+          [
+            "15:10–15:35",
+            "🩷 Qu♡Aly",
+            "15:50–16:50（並行C）"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -1255,5 +1268,5 @@
     "o": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_938523_1796191456097.webp&w=1120",
     "20270110-lc0110": "https://storage.googleapis.com/playyte-ticket-prod_event/pWFDL04O28KPKMn456nj_895580_1797415078009.webp"
   },
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
