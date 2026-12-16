@@ -327,6 +327,17 @@
       "Qu♡Alyは第2部。一般販売：12/9 19:00〜1/8 23:59。出演時間は未発表。"
     ],
     [
+      "2027-01-10",
+      "q",
+      "真冬の！プレゼント大作戦っ♡ -Lollipop♡CHU東名阪ツアー-",
+      "心斎橋FANJ twice",
+      "9:40／10:00（販売ページ・公式タイテ）",
+      "S前方4,000円・A一般1,500円・B女性1,000円（各＋1D）",
+      "20270110-lc0110",
+      "https://ticketdive.com/event/lc0110",
+      "S抽選は12/20 23:59まで。全券種の先着は12/21 20:00から。開場・開演は販売ページの本文と公式タイテ画像で9:40／10:00、販売ページの時刻欄とQu♡Aly公式Xで10:00／10:20と案内が異なります。来場前に最新案内をご確認ください。Qu♡Alyの出演・特典会時刻は一致。"
+    ],
+    [
       "2027-01-16",
       "q",
       "穂村かのん生誕祭",
@@ -1185,6 +1196,43 @@
           ]
         ]
       ]
+    ],
+    "20270110-lc0110": [
+      [
+        "主催者発表のタイムテーブル",
+        [
+          [
+            "10:00–10:20",
+            "おちゃメンタル☆パーティー",
+            "10:30–11:30（並行）"
+          ],
+          [
+            "10:20–10:40",
+            "脳内パステル",
+            "11:30–12:30（並行）"
+          ],
+          [
+            "10:40–11:00",
+            "すーぱーぷーばぁー!!",
+            "終演後"
+          ],
+          [
+            "11:05–11:25",
+            "🩷 Qu♡Aly",
+            "12:30–13:30（終演後）"
+          ],
+          [
+            "11:25–11:45",
+            "ワッツ◎さーくる",
+            "終演後"
+          ],
+          [
+            "11:45–12:25",
+            "Lollipop♡CHU",
+            "終演後"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -1193,7 +1241,8 @@
     "c": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FnnOZ7nUpRHE96cG4m3Gm_606261_1795643303752.webp&w=1120",
     "f": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FFmtmJA0FiXKAzDz8SWn7J_823270_1795251229753.jpeg&w=1120",
     "k": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_836230_1795686120201.jpeg&w=1120",
-    "o": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_938523_1796191456097.webp&w=1120"
+    "o": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_938523_1796191456097.webp&w=1120",
+    "20270110-lc0110": "https://storage.googleapis.com/playyte-ticket-prod_event/pWFDL04O28KPKMn456nj_895580_1797415078009.webp"
   },
   "updated": "2026-12-16"
 }
