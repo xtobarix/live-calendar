@@ -283,7 +283,8 @@
       "8:40／9:00",
       "前売4,000円・当日5,000円＋1D",
       "u",
-      "https://user.my-th.jp/tickets/event/clubasia-0103"
+      "https://user.my-th.jp/tickets/event/clubasia-0103",
+      "スタンプラリー対象。Qu♡Aly目当てで2pt＋写メ券。"
     ],
     [
       "2027-01-04",
@@ -293,7 +294,8 @@
       "8:40／9:00",
       "一般 前売4,500円／当日5,500円・前方 前売9,000円／当日10,000円（各＋1D）",
       "v",
-      "https://user.my-th.jp/tickets/event/duo-0104"
+      "https://user.my-th.jp/tickets/event/duo-0104",
+      "スタンプラリー対象。Qu♡Aly目当てで2pt＋10秒動画券。"
     ],
     [
       "2027-01-04",
@@ -1262,6 +1264,30 @@
           ]
         ]
       ]
+    ],
+    "u": [
+      [
+        "公式発表の出演時間",
+        [
+          [
+            "12:00–12:20",
+            "🩷 Qu♡Aly",
+            "12:45–14:05（並行B）"
+          ]
+        ]
+      ]
+    ],
+    "v": [
+      [
+        "公式発表の出演時間",
+        [
+          [
+            "11:40–12:00",
+            "🩷 Qu♡Aly",
+            "12:20–13:40（並行D）"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -1271,7 +1297,9 @@
     "f": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FFmtmJA0FiXKAzDz8SWn7J_823270_1795251229753.jpeg&w=1120",
     "k": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_836230_1795686120201.jpeg&w=1120",
     "o": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_938523_1796191456097.webp&w=1120",
-    "20270110-lc0110": "https://storage.googleapis.com/playyte-ticket-prod_event/pWFDL04O28KPKMn456nj_895580_1797415078009.webp"
+    "20270110-lc0110": "https://storage.googleapis.com/playyte-ticket-prod_event/pWFDL04O28KPKMn456nj_895580_1797415078009.webp",
+    "u": "https://idolkoushien.com/uploads/images/event/90e7abd01538f0fec699af31087e5909/tt.jpg?20261113=",
+    "v": "https://idolkoushien.com/uploads/images/event/4a64f89f91b37c386305aea16d4552f7/tt.jpg?20261113="
   },
   "updated": "2026-12-17"
 }
