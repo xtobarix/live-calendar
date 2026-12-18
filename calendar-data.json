@@ -288,6 +288,28 @@
       "前売は12/19 12:00〜12/29 14:50。ЯiM:MiR指名で1pt。出演・特典会時刻は未確認。"
     ],
     [
+      "2026-12-31",
+      "r",
+      "Angel Stage 大晦日大感謝祭-DAY-",
+      "OSAKA RUIDO",
+      "12:00／12:30",
+      "一般前売2,000円・当日2,500円（各＋1D 700円）",
+      "20261231-angel-stage-day",
+      "https://ticketdive.com/event/2026_final_show1",
+      "前売は12/19 22:00〜12/31 10:00。ЯiM:MiR 12:50〜13:20、終演後特典会14:30〜15:40。再入場可。"
+    ],
+    [
+      "2026-12-31",
+      "b",
+      "Angel Stage 大晦日大感謝祭-NIGHT-",
+      "OSAKA RUIDO",
+      "16:10／16:40",
+      "一般前売2,000円・当日2,500円（各＋1D 700円）",
+      "20261231-angel-stage-night",
+      "https://ticketdive.com/event/2026_final_show2",
+      "前売は12/19 22:30〜12/31 14:10。ЯiM:MiR 16:40〜17:10、せなここ17:10〜17:15、Qu♡Aly 17:45〜18:15。終演後特典会18:25〜19:35。再入場可。"
+    ],
+    [
       "2027-01-03",
       "q",
       "アイドル甲子園 DAY2",
@@ -1311,6 +1333,60 @@
           ]
         ]
       ]
+    ],
+    "20261231-angel-stage-day": [
+      [
+        "全出演者",
+        [
+          [
+            "12:30–12:50",
+            "secret",
+            ""
+          ],
+          [
+            "12:50–13:20",
+            "💜 ЯiM:MiR",
+            "14:30–15:40"
+          ],
+          [
+            "13:20–13:50",
+            "GΛLNØA",
+            "14:30–15:40"
+          ],
+          [
+            "13:50–14:20",
+            "NEO BREAK",
+            "14:30–15:40"
+          ]
+        ]
+      ]
+    ],
+    "20261231-angel-stage-night": [
+      [
+        "全出演者",
+        [
+          [
+            "16:40–17:10",
+            "💜 ЯiM:MiR",
+            "18:25–19:35"
+          ],
+          [
+            "17:10–17:15",
+            "せなここ",
+            ""
+          ],
+          [
+            "17:15–17:45",
+            "NEO BREAK",
+            "18:25–19:35"
+          ],
+          [
+            "17:45–18:15",
+            "🩷 Qu♡Aly",
+            "18:25–19:35"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -1322,7 +1398,9 @@
     "o": "https://ticketdive.com/_next/image?q=75&url=https%3A%2F%2Fstorage.googleapis.com%2Fplayyte-ticket-prod_event%2FcrvkP3lmIo3vqGZo8Vuu_938523_1796191456097.webp&w=1120",
     "20270110-lc0110": "https://storage.googleapis.com/playyte-ticket-prod_event/pWFDL04O28KPKMn456nj_895580_1797415078009.webp",
     "u": "https://idolkoushien.com/uploads/images/event/90e7abd01538f0fec699af31087e5909/tt.jpg?20261113=",
-    "v": "https://idolkoushien.com/uploads/images/event/4a64f89f91b37c386305aea16d4552f7/tt.jpg?20261113="
+    "v": "https://idolkoushien.com/uploads/images/event/4a64f89f91b37c386305aea16d4552f7/tt.jpg?20261113=",
+    "20261231-angel-stage-day": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_163229_1797588705264.jpeg",
+    "20261231-angel-stage-night": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_164604_1797589199875.webp"
   },
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
