@@ -266,17 +266,18 @@
       "前売一般1,000円・優先2,500円／当日各＋500円（各＋1D）",
       "p",
       "https://tiget.net/events/540292",
-      "前売予約は12/26 23:59まで（優先のコンビニ決済のみ12/23 23:59まで）。撮影は優先エリアのみ、グループごとの規定に従う。 Qu♡Aly 20:20〜20:40、終演後特典会20:45〜21:45、1pt。ЯiM:MiRの出演・特典会時刻は未確認。https://x.com/qualy_info/status/2134272102912180531"
+      "前売予約は12/26 23:59まで（優先のコンビニ決済のみ12/23 23:59まで）。撮影は優先エリアのみ、グループごとの規定に従う。 Qu♡Aly 20:20〜20:40、終演後特典会20:45〜21:45、1pt。ЯiM:MiR 17:45〜18:00、特典会18:10〜19:10（公式TimeTree）。https://x.com/qualy_info/status/2134272102912180531 https://timetreeapp.com/public_calendars/rimmir_info"
     ],
     [
       "2026-12-27",
       "r",
       "プラ祭 超年末SP DAY2",
       "阿倍野ROCKTOWN",
-      "11:00／11:20",
+      "10:40／11:00（主催詳細・公式TimeTree）",
       "前売一般300円・前方3,300円／当日各＋1,000円（各＋1D）",
       "s",
-      "https://ticketdive.com/event/plasai_1227DAY2"
+      "https://ticketdive.com/event/plasai_1227DAY2",
+      "ЯiM:MiR 12:05〜12:25、特典会12:40〜13:40（並行A）。開場・開演は主催タイムテーブルと公式TimeTreeで10:40／11:00。販売ページの上部には旧時刻11:00／11:20が残っています。https://timetreeapp.com/public_calendars/rimmir_info"
     ],
     [
       "2026-12-27",
@@ -1428,6 +1429,11 @@
         "確認済みの出演枠",
         [
           [
+            "17:45–18:00",
+            "💜 ЯiM:MiR",
+            "18:10–19:10"
+          ],
+          [
             "20:20–20:40",
             "🩷 Qu♡Aly",
             "20:45–21:45"
@@ -1446,6 +1452,88 @@
           ]
         ]
       ]
+    ],
+    "s": [
+      [
+        "全出演者",
+        [
+          [
+            "11:00–11:20",
+            "NEO BREAK",
+            "並行A 11:30–12:30"
+          ],
+          [
+            "11:20–11:40",
+            "キラピュアップ",
+            "並行B 11:50–12:50"
+          ],
+          [
+            "11:40–12:00",
+            "BABEL",
+            "並行C 12:05–13:05"
+          ],
+          [
+            "12:05–12:25",
+            "💜 ЯiM:MiR",
+            "並行A 12:40–13:40"
+          ],
+          [
+            "12:25–12:45",
+            "POLARiS",
+            "並行B 13:00–14:00"
+          ],
+          [
+            "12:45–13:05",
+            "#BEMYLOVE",
+            "並行C 13:10–14:10"
+          ],
+          [
+            "13:10–13:35",
+            "meluQ",
+            "並行A 13:50–14:50"
+          ],
+          [
+            "13:35–14:00",
+            "Shibu3 project",
+            "並行B 14:05–15:05"
+          ],
+          [
+            "14:00–14:25",
+            "まいどあり！",
+            "並行C 14:20–15:20"
+          ],
+          [
+            "14:30–14:55",
+            "anemoreel",
+            "並行A 15:00–16:00"
+          ],
+          [
+            "14:55–15:20",
+            "ボクセカ",
+            "並行B 15:15–16:15"
+          ],
+          [
+            "15:20–15:45",
+            "Merry Mellow",
+            "終演後 17:10–18:20"
+          ],
+          [
+            "15:50–16:15",
+            "ParaMilia",
+            "終演後 17:10–18:20"
+          ],
+          [
+            "16:15–16:40",
+            "ChanceMovement",
+            "終演後 17:10–18:20"
+          ],
+          [
+            "16:40–17:05",
+            "すーぱーぷーばぁー!!",
+            "終演後 17:10–18:20"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -1459,7 +1547,8 @@
     "u": "https://idolkoushien.com/uploads/images/event/90e7abd01538f0fec699af31087e5909/tt.jpg?20261113=",
     "v": "https://idolkoushien.com/uploads/images/event/4a64f89f91b37c386305aea16d4552f7/tt.jpg?20261113=",
     "20261231-angel-stage-day": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_163229_1797588705264.jpeg",
-    "20261231-angel-stage-night": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_164604_1797589199875.webp"
+    "20261231-angel-stage-night": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_164604_1797589199875.webp",
+    "s": "https://storage.googleapis.com/playyte-ticket-prod_event/b3dqzVeER9QYiVs21xvp_842502_1797575383892.jpeg"
   },
   "updated": "2026-12-20"
 }
