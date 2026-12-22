@@ -311,7 +311,7 @@
       "一般前売390円・当日2,000円（各＋1D 700円）",
       "20261229-idoorloves-janus",
       "https://livepocket.jp/e/261229id",
-      "前売は12/19 12:00〜12/29 14:50。ЯiM:MiR指名で1pt。出演・特典会時刻は未確認。"
+      "前売12/19 12:00〜12/29 14:50（コンビニ決済は終了2日前まで）。ЯiM:MiR 15:10〜15:30、特典会15:40〜16:50（並行B）、1pt。https://x.com/RiMMiR_official/status/2135359718700863579"
     ],
     [
       "2026-12-31",
@@ -464,7 +464,7 @@
       "前売2,000円・当日2,500円（各＋1D）",
       "20270124-cutecollect1",
       "https://ticketdive.com/event/CuteCollect_vol1",
-      "前売先着12/23 22:00〜1/24 11:00。電話番号認証済みアカウントで申込。ЯiM:MiR 12:20〜12:45、Qu♡Aly 13:35〜14:00、終演後特典会14:10〜15:10。Qu♡Aly公式告知：1pt。https://x.com/qualy_info/status/2135344618820849898"
+      "前売先着12/23 22:00〜1/24 11:00。電話番号認証済みアカウントで申込。ЯiM:MiR 12:20〜12:45、Qu♡Aly 13:35〜14:00、終演後特典会14:10〜15:10。両グループ公式告知：各1pt。https://x.com/qualy_info/status/2135344618820849898 https://x.com/RiMMiR_official/status/2135358497638486274"
     ],
     [
       "2027-01-25",
@@ -1767,6 +1767,103 @@
           ]
         ]
       ]
+    ],
+    "20261229-idoorloves-janus": [
+      [
+        "全出演者",
+        [
+          [
+            "14:50–15:10",
+            "meluQ",
+            "15:20–16:00（並行A）"
+          ],
+          [
+            "15:10–15:30",
+            "💜 ЯiM:MiR",
+            "15:40–16:50（並行B）"
+          ],
+          [
+            "15:30–15:50",
+            "GΛLNØA",
+            "16:00–17:10（並行C）"
+          ],
+          [
+            "15:55–16:15",
+            "CRYZ",
+            "16:50–18:00（並行A）"
+          ],
+          [
+            "16:15–16:35",
+            "妖狐繚乱",
+            "16:50–18:00（並行B）"
+          ],
+          [
+            "16:35–16:55",
+            "LyricalPopParadox",
+            "17:10–18:20（並行C）"
+          ],
+          [
+            "17:00–17:20",
+            "ディノゾール",
+            "18:00–19:10（並行A）"
+          ],
+          [
+            "17:20–17:40",
+            "CYCLONISTA",
+            "18:00–19:10（並行B）"
+          ],
+          [
+            "17:40–18:00",
+            "matatabi",
+            "18:20–19:30（並行C）"
+          ],
+          [
+            "18:00–18:20",
+            "調整時間",
+            ""
+          ],
+          [
+            "18:20–18:40",
+            "Charlotte",
+            "19:10–20:20（並行A）"
+          ],
+          [
+            "18:40–19:00",
+            "キラピュアップ",
+            "19:10–20:20（並行B）"
+          ],
+          [
+            "19:00–19:20",
+            "リボンのないぷれぜんと",
+            "19:30–20:40（並行C）"
+          ],
+          [
+            "19:25–19:45",
+            "NEO BREAK",
+            "20:20–21:30（並行A）"
+          ],
+          [
+            "19:45–20:05",
+            "セツナフロート",
+            "20:20–21:30（並行B）"
+          ],
+          [
+            "20:05–20:25",
+            "sync-sens",
+            "21:15–22:25（終演後）"
+          ],
+          [
+            "20:30–20:50",
+            "神薙-時うさぎ-",
+            "21:15–22:25（終演後）"
+          ],
+          [
+            "20:50–21:10",
+            "ELEVYZ",
+            "21:15–22:25（終演後）"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -1783,7 +1880,8 @@
     "20261231-angel-stage-night": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_164604_1797589199875.webp",
     "s": "https://storage.googleapis.com/playyte-ticket-prod_event/b3dqzVeER9QYiVs21xvp_842502_1797575383892.jpeg",
     "m": "https://storage.googleapis.com/playyte-ticket-prod_event/b3dqzVeER9QYiVs21xvp_987796_1797575322453.jpeg",
-    "t": "https://storage.googleapis.com/playyte-ticket-prod_event/b3dqzVeER9QYiVs21xvp_957192_1797575467931.jpeg"
+    "t": "https://storage.googleapis.com/playyte-ticket-prod_event/b3dqzVeER9QYiVs21xvp_957192_1797575467931.jpeg",
+    "20261229-idoorloves-janus": "https://livepocket.jp/public/event_image/filename/741875/bc94fff1f21e8f5592174634ccc0d100850994e7b029c21a09159a8ef4926852.webp"
   },
   "updated": "2026-12-22"
 }
