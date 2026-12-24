@@ -291,7 +291,7 @@
       "一般1,900円・優先S3,000円・女性1,000円＋1D",
       "20261227-diavel",
       "https://ticketdive.com/event/diavel20261227a",
-      "Qu♡Aly公式TimeTree：https://timetr.ee/p/qualy/3098112831155776670。ここあいるOAも出演。"
+      "Qu♡Aly公式TimeTree：https://timetr.ee/p/qualy/3098112831155776670。ここあいるOAも出演。 主催タイテ掲載元：MIRA DOLL公式TimeTree https://timetr.ee/p/miradoll_info/3055303407995227230、カミサマパレード公式TimeTree https://timetr.ee/p/kamipare_info/3072452130722654476。"
     ],
     [
       "2026-12-28",
@@ -1237,7 +1237,7 @@
     ],
     "20261227-diavel": [
       [
-        "公式発表の確認済み出演時間（全体は確認中）",
+        "全出演者（主催者発表）",
         [
           [
             "11:55–12:10",
@@ -1245,8 +1245,33 @@
             "—"
           ],
           [
+            "12:10–12:35",
+            "AIMIA",
+            "12:40–13:55（並行）"
+          ],
+          [
+            "12:35–13:00",
+            "ELEVYZ",
+            "13:05–14:20（並行）"
+          ],
+          [
+            "13:00–13:25",
+            "MIRA DOLL",
+            "14:50–16:20（終演後）"
+          ],
+          [
+            "13:25–13:50",
+            "カミサマパレード",
+            "14:50–16:20（終演後）"
+          ],
+          [
             "13:50–14:15",
             "🩷 Qu♡Aly",
+            "14:50–16:20（終演後）"
+          ],
+          [
+            "14:15–14:50",
+            "DIAVEL",
             "14:50–16:20（終演後）"
           ]
         ]
@@ -2590,7 +2615,8 @@
     "20261229-idoorloves-janus": "https://livepocket.jp/public/event_image/filename/741875/bc94fff1f21e8f5592174634ccc0d100850994e7b029c21a09159a8ef4926852.webp",
     "p": "https://attachments.timetreeapp.com/public_event/8ce1/2026-12-19/189884-1797691067277.jpg",
     "20270112-amfes12": "https://attachments.timetreeapp.com/public_event/0d44/2026-12-21/184235-1797853389568.jpg",
-    "w": "https://d13rtcers002cb.cloudfront.net/images/6a6cecec-5090-4b50-ba47-043ab3721b96"
+    "w": "https://d13rtcers002cb.cloudfront.net/images/6a6cecec-5090-4b50-ba47-043ab3721b96",
+    "20261227-diavel": "https://attachments.timetreeapp.com/public_event/f57e/2026-11-17/0-1794908107071.jpg"
   },
   "updated": "2026-12-24"
 }
