@@ -536,6 +536,17 @@
       "日付・会場のみ確認。開場・開演・チケット情報は未確認。"
     ],
     [
+      "2027-01-28",
+      "r",
+      "FERMATA",
+      "心斎橋DROP",
+      "17:30／17:50",
+      "前売2,200円・当日2,800円（各＋1D 700円）",
+      "20270128-fermata",
+      "https://livepocket.jp/e/270128fm",
+      "ЯiM:MiR公式・主催販売ページで確認。先着12/28 18:00〜1/28 17:50。1pt。出演・特典会時刻は未発表。https://x.com/RiMMiR_official/status/2136748858147279089"
+    ],
+    [
       "2027-01-30",
       "q",
       "UP-T FESTIVAL WEST Vol.3",
@@ -2649,7 +2660,8 @@
     "p": "https://attachments.timetreeapp.com/public_event/8ce1/2026-12-19/189884-1797691067277.jpg",
     "20270112-amfes12": "https://attachments.timetreeapp.com/public_event/0d44/2026-12-21/184235-1797853389568.jpg",
     "w": "https://d13rtcers002cb.cloudfront.net/images/6a6cecec-5090-4b50-ba47-043ab3721b96",
-    "20261227-diavel": "https://attachments.timetreeapp.com/public_event/f57e/2026-11-17/0-1794908107071.jpg"
+    "20261227-diavel": "https://attachments.timetreeapp.com/public_event/f57e/2026-11-17/0-1794908107071.jpg",
+    "20270128-fermata": "https://livepocket.jp/public/event_image/filename/743421/46dd3f6e7b1f6e8fbf62f44153a8b3b0c9d70e628445df4b0124e1905d39178b.webp"
   },
   "updated": "2026-12-26"
 }
