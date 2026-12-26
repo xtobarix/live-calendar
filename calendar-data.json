@@ -527,13 +527,13 @@
     [
       "2027-01-26",
       "r",
-      "音羽るん生誕祭",
+      "笑門来福 -音羽るん二十歳の宴-",
       "OSAKA RUIDO",
-      "未確認",
-      "未確認",
+      "19:00／19:30",
+      "前売1,500円・当日2,000円（各＋1D）",
       "20270126-run-birthday",
-      "",
-      "日付・会場のみ確認。開場・開演・チケット情報は未確認。"
+      "https://ticketdive.com/event/run_20th",
+      "ЯiM:MiR公式・販売ページで確認。12/27 22:00〜1/26 17:00販売。再入場可。ライブ19:30–20:30、特典会20:40–22:00。https://x.com/RiMMiR_official/status/2136809266736677277"
     ],
     [
       "2027-01-28",
@@ -2639,6 +2639,18 @@
           ]
         ]
       ]
+    ],
+    "20270126-run-birthday": [
+      [
+        "全出演者",
+        [
+          [
+            "19:30–20:30",
+            "💜 ЯiM:MiR",
+            "20:40–22:00（終演後）"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -2661,7 +2673,8 @@
     "20270112-amfes12": "https://attachments.timetreeapp.com/public_event/0d44/2026-12-21/184235-1797853389568.jpg",
     "w": "https://d13rtcers002cb.cloudfront.net/images/6a6cecec-5090-4b50-ba47-043ab3721b96",
     "20261227-diavel": "https://attachments.timetreeapp.com/public_event/f57e/2026-11-17/0-1794908107071.jpg",
-    "20270128-fermata": "https://livepocket.jp/public/event_image/filename/743421/46dd3f6e7b1f6e8fbf62f44153a8b3b0c9d70e628445df4b0124e1905d39178b.webp"
+    "20270128-fermata": "https://livepocket.jp/public/event_image/filename/743421/46dd3f6e7b1f6e8fbf62f44153a8b3b0c9d70e628445df4b0124e1905d39178b.webp",
+    "20270126-run-birthday": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_257616_1798263868443.webp"
   },
   "updated": "2026-12-26"
 }
