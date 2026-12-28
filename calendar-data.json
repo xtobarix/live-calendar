@@ -599,7 +599,7 @@
       "観覧無料",
       "20270215-angel",
       "https://x.com/qualy_info/status/2137503855726268430",
-      "販売・配券17:30開始（購入者優先入場、整理番号ランダム・先着1人1枚）。ブロマイド1,000円、チェキ1,500円（サイン・トーク付）。ライブ撮影可、雨天時会場変更の場合あり。特典会では動画券・写メ券・私物サイン券等は使用不可。ЯiM:MiR公式：https://x.com/RiMMiR_official/status/2137503848831066152。NEO BREAKの個別時刻は未確認。"
+      "販売・配券17:30開始（購入者優先入場、整理番号ランダム・先着1人1枚）。ブロマイド1,000円、チェキ1,500円（サイン・トーク付）。ライブ撮影可、雨天時会場変更の場合あり。特典会では動画券・写メ券・私物サイン券等は使用不可。ЯiM:MiR公式：https://x.com/RiMMiR_official/status/2137503848831066152。NEO BREAK公式：https://x.com/NEOBREAK_info/status/2137503849187287143。"
     ],
     [
       "2027-02-21",
@@ -615,12 +615,13 @@
     [
       "2027-02-25",
       "q",
-      "2.5周年ワンマン",
+      "Qu♡Aly 2.5周年ワンマンライブ「くるくる☆Wonderland」",
       "BIGCAT",
-      "未確認",
-      "未確認",
+      "18:00／19:00",
+      "SS 8,500円・S 3,000円・一般/招待 1,000円（各＋1D）",
       "x",
-      ""
+      "https://ticketdive.com/event/2-5th_anniversary",
+      "12/29 22:00〜2/25 16:00 Web販売（SS/S/Web一般）。手売り一般・招待は後日販売。SS：限定TシャツXL・集合アクスタ・ステッカー・最優先入場。S：ステッカー・優先入場。入場順SS→S→手売り一般→Web一般→招待、エリア分けなし。公式：https://x.com/qualy_info/status/2137534139641495875"
     ],
     [
       "2027-06-22",
@@ -2704,7 +2705,7 @@
     ],
     "20270215-angel": [
       [
-        "公式発表の出演時間（NEO BREAKの個別時刻は未確認）",
+        "公式発表の出演時間",
         [
           [
             "19:00–19:20",
@@ -2712,14 +2713,26 @@
             "20:00–21:15（終演後）"
           ],
           [
-            "未確認",
+            "19:20–19:40",
             "NEO BREAK",
-            "終演後（個別時刻未確認）"
+            "20:00–21:15（終演後）"
           ],
           [
             "19:40–20:00",
             "🩷 Qu♡Aly",
             "20:00–21:15（終演後）"
+          ]
+        ]
+      ]
+    ],
+    "x": [
+      [
+        "公式タイムテーブル",
+        [
+          [
+            "19:00–20:20",
+            "🩷 Qu♡Aly",
+            "20:30–21:30（終演後）"
           ]
         ]
       ]
@@ -2750,7 +2763,8 @@
     "20270103-airfes": "https://storage.googleapis.com/playyte-ticket-prod_event/JB9Pvhz7WqTMvm6i0XNW_830519_1798343606090.jpeg",
     "20270104-q-neobreak-shibuya": "https://pbs.twimg.com/media/HamrrcbbMAAtLSd.jpg?name=orig",
     "20270215-angel": "https://pbs.twimg.com/media/HaiSgU9bsAEjuan.jpg?name=orig",
-    "20270221-ogg": "https://pbs.twimg.com/media/HanduEQbcAA4wv3.jpg?name=orig"
+    "20270221-ogg": "https://pbs.twimg.com/media/HanduEQbcAA4wv3.jpg?name=orig",
+    "x": "https://pbs.twimg.com/media/HaoLt3VbEAEoRuT.jpg?name=orig"
   },
   "updated": "2026-12-28"
 }
