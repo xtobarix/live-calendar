@@ -591,6 +591,28 @@
       "公式案内：京錦STAGE 9:30〜19:00、平安STAGE 10:00〜16:00。ЯiM:MiRの出演枠は未発表。TicketMeで12/20 22:00発売、2/6 23:59締切。日付ごとに券が分かれています。"
     ],
     [
+      "2027-02-15",
+      "b",
+      "Angel Stage - FREE LIVE SP -",
+      "ヨドバシ梅田 2階 Links広場",
+      "開演19:00（優先入場18:45）",
+      "観覧無料",
+      "20270215-angel",
+      "https://x.com/qualy_info/status/2137503855726268430",
+      "販売・配券17:30開始（購入者優先入場、整理番号ランダム・先着1人1枚）。ブロマイド1,000円、チェキ1,500円（サイン・トーク付）。ライブ撮影可、雨天時会場変更の場合あり。特典会では動画券・写メ券・私物サイン券等は使用不可。ЯiM:MiR公式：https://x.com/RiMMiR_official/status/2137503848831066152。NEO BREAKの個別時刻は未確認。"
+    ],
+    [
+      "2027-02-21",
+      "q",
+      "OSAKA GIRLS GIRLS circuit!!",
+      "BANANA HALL / amHALL / BANGBOO / Zeela",
+      "10:30／11:00",
+      "前方10,000円・通常4,000円（当日各＋1,000円）＋1D 700円",
+      "20270221-ogg",
+      "https://ticketdive.com/event/ogg_0221",
+      "前方先行抽選12/26 20:00〜1/4 23:59、結果1/5以降。前方・通常一般先着1/5 20:00〜2/21 23:59（販売ページ）。電話番号認証必須。再入場自由、公式第2弾画像では入場・再入場時1D必須。1pt。Qu♡Alyの会場・出演・特典会時刻は未発表。公式：https://x.com/qualy_info/status/2137503851921977569"
+    ],
+    [
       "2027-02-25",
       "q",
       "2.5周年ワンマン",
@@ -2679,6 +2701,28 @@
           ]
         ]
       ]
+    ],
+    "20270215-angel": [
+      [
+        "公式発表の出演時間（NEO BREAKの個別時刻は未確認）",
+        [
+          [
+            "19:00–19:20",
+            "💜 ЯiM:MiR",
+            "20:00–21:15（終演後）"
+          ],
+          [
+            "未確認",
+            "NEO BREAK",
+            "終演後（個別時刻未確認）"
+          ],
+          [
+            "19:40–20:00",
+            "🩷 Qu♡Aly",
+            "20:00–21:15（終演後）"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -2704,7 +2748,9 @@
     "20270128-fermata": "https://livepocket.jp/public/event_image/filename/743421/46dd3f6e7b1f6e8fbf62f44153a8b3b0c9d70e628445df4b0124e1905d39178b.webp",
     "20270126-run-birthday": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_257616_1798263868443.webp",
     "20270103-airfes": "https://storage.googleapis.com/playyte-ticket-prod_event/JB9Pvhz7WqTMvm6i0XNW_830519_1798343606090.jpeg",
-    "20270104-q-neobreak-shibuya": "https://pbs.twimg.com/media/HamrrcbbMAAtLSd.jpg?name=orig"
+    "20270104-q-neobreak-shibuya": "https://pbs.twimg.com/media/HamrrcbbMAAtLSd.jpg?name=orig",
+    "20270215-angel": "https://pbs.twimg.com/media/HaiSgU9bsAEjuan.jpg?name=orig",
+    "20270221-ogg": "https://pbs.twimg.com/media/HanduEQbcAA4wv3.jpg?name=orig"
   },
   "updated": "2026-12-28"
 }
