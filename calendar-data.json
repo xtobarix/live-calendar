@@ -471,14 +471,25 @@
     ],
     [
       "2027-01-16",
-      "q",
-      "穂村かのん生誕祭",
+      "b",
+      "Qu♡Aly穂村かのん生誕祭-かのんとのんびりティータイム-【昼】",
       "OSAKA RUIDO",
-      "未確認",
-      "未確認",
+      "11:00／11:20",
+      "前売2,000円・当日2,500円（各＋1D）",
       "20270116-q-kanon-birthday",
-      "",
-      "メンバー公開の予定表で日程、本人の公開Xプロフィールで会場を確認。時間・チケットは詳細待ち。https://x.com/QuAly_KANON"
+      "https://ticketdive.com/event/kanon-hbd-1",
+      "公式TimeTree・主催者の販売ページとタイテ画像で確認。前売先着1/1 22:00〜1/16 9:00。再入場可。"
+    ],
+    [
+      "2027-01-16",
+      "q",
+      "Qu♡Aly穂村かのん生誕祭-かのんとのんびりティータイム-【夜】",
+      "OSAKA RUIDO",
+      "17:00／17:30",
+      "前売2,000円・当日2,500円（各＋1D）",
+      "20270116-q-kanon-birthday-night",
+      "https://ticketdive.com/event/kanon-hbd-2",
+      "公式TimeTree・主催者の販売ページとタイテ画像で確認。前売先着1/1 22:30〜1/16 15:00。再入場可。"
     ],
     [
       "2027-01-16",
@@ -493,14 +504,25 @@
     ],
     [
       "2027-01-17",
-      "q",
-      "陽暖こるり生誕祭",
+      "b",
+      "Qu♡Aly陽暖こるり生誕祭 -にゃんにゃんこるりがにゃんばーわん！-【昼】",
       "OSAKA RUIDO",
-      "未確認",
-      "未確認",
+      "11:30／12:00",
+      "前売2,000円・当日2,500円（各＋1D）",
       "20270117-q-koruri-birthday",
-      "",
-      "本人の公開予定表とXプロフィールで日程・会場を確認。時間・チケットは詳細待ち。 12/27に本人がカバー曲を公開。音羽るん本人の告知では昼対バンでЯiM:MiRとこるりがコラボ予定。詳細・出演時刻は後日。https://x.com/QuAly_KORURI/status/2137179205293211984 https://x.com/RiMMiR_run/status/2137181176968384983"
+      "https://ticketdive.com/event/koruri-hbd-1",
+      "公式TimeTree・主催者の販売ページとタイテ画像で確認。前売先着1/2 22:00〜1/17 9:30。再入場可。 音羽るん本人の告知では昼対バンでЯiM:MiRとこるりがコラボ予定（詳細は後日）。https://x.com/RiMMiR_run/status/2137181176968384983"
+    ],
+    [
+      "2027-01-17",
+      "q",
+      "Qu♡Aly陽暖こるり生誕祭 -にゃんにゃんこるりがにゃんばーわん！-【夜】",
+      "OSAKA RUIDO",
+      "17:30／18:00",
+      "前売2,000円・当日2,500円（各＋1D）",
+      "20270117-q-koruri-birthday-night",
+      "https://ticketdive.com/event/koruri-hbd-2",
+      "公式TimeTree・主催者の販売ページとタイテ画像で確認。前売先着1/2 22:30〜1/17 15:30。再入場可。 販売ページの本文タイテ冒頭には昼のOPEN/STARTも記載されるが、販売ページ上部・夜の案内・タイテ画像の17:30／18:00を採用。"
     ],
     [
       "2027-01-23",
@@ -3265,6 +3287,104 @@
           ]
         ]
       ]
+    ],
+    "20270116-q-kanon-birthday": [
+      [
+        "全出演者",
+        [
+          [
+            "11:20–11:45",
+            "💜 ЯiM:MiR",
+            "13:10–14:20（終演後）"
+          ],
+          [
+            "11:45–12:10",
+            "anemoreel",
+            "13:10–14:20（終演後）"
+          ],
+          [
+            "12:10–12:35",
+            "NEO BREAK",
+            "13:10–14:20（終演後）"
+          ],
+          [
+            "12:35–13:00",
+            "🩷 Qu♡Aly",
+            "13:10–14:20（終演後）"
+          ],
+          [
+            "13:00–13:10",
+            "準備",
+            "—"
+          ]
+        ]
+      ]
+    ],
+    "20270116-q-kanon-birthday-night": [
+      [
+        "全出演者",
+        [
+          [
+            "17:30–18:50",
+            "🩷 Qu♡Aly",
+            "19:00–20:40（終演後）"
+          ],
+          [
+            "18:50–19:00",
+            "準備",
+            "—"
+          ]
+        ]
+      ]
+    ],
+    "20270117-q-koruri-birthday": [
+      [
+        "全出演者",
+        [
+          [
+            "12:00–12:25",
+            "💜 ЯiM:MiR",
+            "13:50–15:00（終演後）"
+          ],
+          [
+            "12:25–12:50",
+            "宇宙∞プラネクシア",
+            "13:50–15:00（終演後）"
+          ],
+          [
+            "12:50–13:15",
+            "NEO BREAK",
+            "13:50–15:00（終演後）"
+          ],
+          [
+            "13:15–13:40",
+            "🩷 Qu♡Aly",
+            "13:50–15:00（終演後）"
+          ],
+          [
+            "13:40–13:50",
+            "準備",
+            "—"
+          ]
+        ]
+      ]
+    ],
+    "20270117-q-koruri-birthday-night": [
+      [
+        "全出演者",
+        [
+          [
+            "18:00–19:20",
+            "🩷 Qu♡Aly",
+            "19:30–21:10（終演後）"
+          ],
+          [
+            "19:20–19:30",
+            "準備",
+            "—"
+          ]
+        ]
+      ]
     ]
   },
   "images": {
@@ -3296,7 +3416,11 @@
     "x": "https://pbs.twimg.com/media/HaoLt3VbEAEoRuT.jpg?name=orig",
     "20270103-girls-live-diary": "https://pbs.twimg.com/media/Haqnt2nbMAAsFRW.jpg?name=orig",
     "20270110-girls-delight428": "https://pbs.twimg.com/media/HayKYHragAAgyFY.jpg?name=orig",
-    "20270111-girls-delight429": "https://pbs.twimg.com/media/HayMNwMbQAAubeU.jpg?name=orig"
+    "20270111-girls-delight429": "https://pbs.twimg.com/media/HayMNwMbQAAubeU.jpg?name=orig",
+    "20270116-q-kanon-birthday": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_896502_1798646634019_line.jpeg",
+    "20270116-q-kanon-birthday-night": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_308200_1798646900565_line.jpeg",
+    "20270117-q-koruri-birthday": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_168559_1798671020234_line.jpeg",
+    "20270117-q-koruri-birthday-night": "https://storage.googleapis.com/playyte-ticket-prod_event/nnOZ7nUpRHE96cG4m3Gm_427177_1798671221514_line.jpeg"
   },
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
